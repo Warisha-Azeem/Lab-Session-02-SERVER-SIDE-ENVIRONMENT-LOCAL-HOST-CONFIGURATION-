@@ -1,0 +1,28 @@
+body {
+  background-color: #1a1a1a;
+  color: #00ff00;
+  font-family: monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+.server-status {
+  border: 2px solid #00ff00;
+  padding: 30px;
+  border-radius: 5px;
+  text-align: center;
+  box-shadow: 0 0 15px #00ff00;
+}
+#status-light {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: grey;
+  margin: 20px auto;
+}
+.online {
+  background-color: #00ff00 !important;
+  box-shadow: 0 0 10px #00ff00;
+}
